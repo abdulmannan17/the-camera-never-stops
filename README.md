@@ -33,22 +33,6 @@ Use these exact filenames, including capital letters. GitHub Pages hosting is ca
 
 The player displays the first choice when the opening clip ends, the second choice after the selected branch, and then plays the chosen ending.
 
-## Publish with GitHub Pages
-
-1. Sign in to GitHub and create a new **public** repository named `the-camera-never-stops`.
-2. Upload `index.html`, the `videos` folder, and this README.
-3. Open the repository's **Settings → Pages**.
-4. Under **Build and deployment**, choose **Deploy from a branch**.
-5. Choose branch `main` and folder `/ (root)`, then save.
-6. Wait for GitHub Pages to publish. Your URL will look like:
-   `https://YOUR-USERNAME.github.io/the-camera-never-stops/`
-
-You can publish the website before your videos are ready. Until the clips are added, the player will show a clear missing-video message and let you continue through the choice flow to test the branching.
-
-## Add your edited videos later
-
-Upload the seven MP4 files into the `videos` folder using the exact names above. Commit the changes. GitHub Pages will update the site automatically.
-
 ## Video export suggestions
 
 - MP4 container, H.264 video, AAC audio.
